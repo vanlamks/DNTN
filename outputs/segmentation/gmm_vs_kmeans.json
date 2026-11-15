@@ -1,0 +1,140 @@
+{
+ "k": 4,
+ "n_components_pca": 17,
+ "n_train": 24000,
+ "n_test": 6000,
+ "methods": {
+  "kmeans": {
+   "train": {
+    "silhouette": 0.26682079755448596,
+    "davies_bouldin": 1.3871281809101206,
+    "calinski_harabasz": 4773.453924517378,
+    "eta2_default": 0.11088369946290157,
+    "min_cluster_share": 0.09645833333333333,
+    "cluster_shares": [
+     0.4848,
+     0.3059,
+     0.1128,
+     0.0965
+    ],
+    "default_rate_by_cluster": [
+     0.158,
+     0.1934,
+     0.6064,
+     0.1762
+    ],
+    "default_rate_range": 0.44830754958507524
+   },
+   "test": {
+    "silhouette": 0.26611116937615004,
+    "davies_bouldin": 1.3986221942785935,
+    "calinski_harabasz": 1244.0393718648102,
+    "eta2_default": 0.10424019498065078,
+    "min_cluster_share": 0.09633333333333334,
+    "cluster_shares": [
+     0.4853,
+     0.3073,
+     0.111,
+     0.0963
+    ],
+    "default_rate_by_cluster": [
+     0.1638,
+     0.1833,
+     0.5991,
+     0.1955
+    ],
+    "default_rate_range": 0.43529415404415406
+   },
+   "stability_ari_mean": 0.9970180646755207,
+   "stability_ari_min": 0.9950341799005719
+  },
+  "gmm_full": {
+   "train": {
+    "silhouette": 0.024198992558941552,
+    "davies_bouldin": 4.350630868905992,
+    "calinski_harabasz": 498.9048221689965,
+    "eta2_default": 0.01904896411633422,
+    "min_cluster_share": 0.006625,
+    "cluster_shares": [
+     0.1335,
+     0.0066,
+     0.52,
+     0.3398
+    ],
+    "default_rate_by_cluster": [
+     0.1139,
+     0.1509,
+     0.2717,
+     0.1875
+    ],
+    "default_rate_range": 0.15777287344428947
+   },
+   "test": {
+    "silhouette": 0.021858344591634545,
+    "davies_bouldin": 4.080786554124721,
+    "calinski_harabasz": 131.1095839303817,
+    "eta2_default": 0.020241896766914267,
+    "min_cluster_share": 0.0045,
+    "cluster_shares": [
+     0.1318,
+     0.0045,
+     0.5282,
+     0.3355
+    ],
+    "default_rate_by_cluster": [
+     0.1087,
+     0.1852,
+     0.2723,
+     0.1853
+    ],
+    "default_rate_range": 0.1636025195088801
+   },
+   "stability_ari_mean": 0.9535929698391262,
+   "stability_ari_min": 0.8895415611573001
+  },
+  "gmm_diag": {
+   "train": {
+    "silhouette": 0.005478796383781628,
+    "davies_bouldin": 4.753705022843234,
+    "calinski_harabasz": 576.5043755888001,
+    "eta2_default": 0.04164901313113875,
+    "min_cluster_share": 0.03979166666666667,
+    "cluster_shares": [
+     0.2361,
+     0.0398,
+     0.193,
+     0.5311
+    ],
+    "default_rate_by_cluster": [
+     0.1964,
+     0.134,
+     0.3926,
+     0.1765
+    ],
+    "default_rate_range": 0.2585403851350052
+   },
+   "test": {
+    "silhouette": 0.012688273895908354,
+    "davies_bouldin": 4.563066143346232,
+    "calinski_harabasz": 154.84417582274529,
+    "eta2_default": 0.03648686634395095,
+    "min_cluster_share": 0.04066666666666666,
+    "cluster_shares": [
+     0.226,
+     0.0407,
+     0.18,
+     0.5533
+    ],
+    "default_rate_by_cluster": [
+     0.2102,
+     0.1107,
+     0.3852,
+     0.1804
+    ],
+    "default_rate_range": 0.27452944748026714
+   },
+   "stability_ari_mean": 0.9993043236676755,
+   "stability_ari_min": 0.9986163383456196
+  }
+ }
+}

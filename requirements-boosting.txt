@@ -1,0 +1,8 @@
+# Cài riêng SAU KHI requirements.txt đã cài xong thành công:
+#   pip install -r requirements-boosting.txt
+#
+# Nếu 2 dòng dưới đây cài lỗi (thường do Python 32-bit không có wheel sẵn),
+# pipeline vẫn chạy được với 2 thuật toán còn lại:
+#   python main.py --algorithms logistic_regression random_forest
+xgboost>=2.0
+lightgbm>=4.3

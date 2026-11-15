@@ -1,0 +1,32 @@
+{
+  "algorithm": "logistic_regression",
+  "seed": 42,
+  "split_seeds": [
+    20261109,
+    20261110
+  ],
+  "n_fit": 19200,
+  "n_cal": 4800,
+  "n_holdout": 6000,
+  "sim_n": 2000,
+  "n_bins": 10,
+  "min_group": 100,
+  "drift_features": [
+    "LIMIT_BAL",
+    "AVG_UTIL_RATIO",
+    "MAX_DELAY"
+  ],
+  "python": "3.13.5",
+  "data_sha256": "3cf212053ed7be445366667d4332849988951fd471308211f96ba786b6208545",
+  "status": "simulation_only_not_observed_temporal_drift",
+  "caveats": [
+    "Fixed holdout: cannot assert external or temporal generalization",
+    "Do not choose a calibration method on the final holdout; use nested validation for selection",
+    "All resampling is from static test data, and synthetic stages are not independent",
+    "Stage C is simulated label-prior/case-mix shift, NOT concept drift",
+    "No actual income field is present in the V10 trained predictors",
+    "No ground-truth outcomes over time, hence no real concept/performance drift detection",
+    "Subgroup bins with few events can be unreliable; inspect counts",
+    "PSI has no universal threshold and all divergence metrics are descriptive"
+  ]
+}

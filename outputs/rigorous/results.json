@@ -1,0 +1,367 @@
+{
+ "algorithms": [
+  "logistic",
+  "hist_gb"
+ ],
+ "repeats": 3,
+ "folds": 5,
+ "n_rows": 30000,
+ "pca_variance": 0.9,
+ "statistics": {
+  "logistic": {
+   "auc_raw": 0.7572264233982887,
+   "auc_pca": 0.7344772239817623,
+   "mean_diff": -0.02274919941652648,
+   "ci95_diff_normal": [
+    -0.023943370784536868,
+    -0.021555028048516094
+   ],
+   "t_nadeau_bengio": -17.132026208431043,
+   "p_nadeau_bengio": 8.66716557651096e-11,
+   "p_wilcoxon": 6.103515625e-05,
+   "pca_wins_folds": 0,
+   "n_folds": 15
+  },
+  "hist_gb": {
+   "auc_raw": 0.7870368690431419,
+   "auc_pca": 0.7701055132303172,
+   "mean_diff": -0.016931355812824418,
+   "ci95_diff_normal": [
+    -0.018289077886310054,
+    -0.015573633739338781
+   ],
+   "t_nadeau_bengio": -11.214763625564741,
+   "p_nadeau_bengio": 2.2184364193893848e-08,
+   "p_wilcoxon": 6.103515625e-05,
+   "pca_wins_folds": 0,
+   "n_folds": 15
+  }
+ },
+ "cost": {
+  "logistic/raw": {
+   "2": {
+    "threshold": 0.3311668718656251,
+    "cost_per_customer": 0.3144,
+    "recall": 0.5213984327908379,
+    "precision": 0.5290519877675841,
+    "reject_share": 0.218,
+    "cost_accept_all": 0.4424,
+    "cost_reject_all": 0.7788
+   },
+   "3": {
+    "threshold": 0.25321562491588784,
+    "cost_per_customer": 0.4127,
+    "recall": 0.5910186859553949,
+    "precision": 0.4805783604950374,
+    "reject_share": 0.27203333333333335,
+    "cost_accept_all": 0.6636,
+    "cost_reject_all": 0.7788
+   },
+   "5": {
+    "threshold": 0.15928749485642643,
+    "cost_per_customer": 0.5725,
+    "recall": 0.711121157323689,
+    "precision": 0.38337801608579086,
+    "reject_share": 0.4103,
+    "cost_accept_all": 1.106,
+    "cost_reject_all": 0.7788
+   },
+   "10": {
+    "threshold": 0.09114957706136045,
+    "cost_per_customer": 0.7422666666666666,
+    "recall": 0.9575045207956601,
+    "precision": 0.24625997984652354,
+    "reject_share": 0.8600666666666666,
+    "cost_accept_all": 2.212,
+    "cost_reject_all": 0.7788
+   }
+  },
+  "logistic/pca": {
+   "2": {
+    "threshold": 0.29530201294878466,
+    "cost_per_customer": 0.3093,
+    "recall": 0.5239602169981917,
+    "precision": 0.5400745573159367,
+    "reject_share": 0.2146,
+    "cost_accept_all": 0.4424,
+    "cost_reject_all": 0.7788
+   },
+   "3": {
+    "threshold": 0.2759418860479367,
+    "cost_per_customer": 0.4099333333333333,
+    "recall": 0.55666063893912,
+    "precision": 0.515489813005861,
+    "reject_share": 0.23886666666666667,
+    "cost_accept_all": 0.6636,
+    "cost_reject_all": 0.7788
+   },
+   "5": {
+    "threshold": 0.21272916976839648,
+    "cost_per_customer": 0.5883,
+    "recall": 0.6318565400843882,
+    "precision": 0.43554586060039474,
+    "reject_share": 0.3209,
+    "cost_accept_all": 1.106,
+    "cost_reject_all": 0.7788
+   },
+   "10": {
+    "threshold": 0.05923459543077964,
+    "cost_per_customer": 0.7694666666666666,
+    "recall": 0.9853827606992164,
+    "precision": 0.22821345059854117,
+    "reject_share": 0.9551,
+    "cost_accept_all": 2.212,
+    "cost_reject_all": 0.7788
+   }
+  },
+  "hist_gb/raw": {
+   "2": {
+    "threshold": 0.3491259612324738,
+    "cost_per_customer": 0.29856666666666665,
+    "recall": 0.48884870403857744,
+    "precision": 0.59885545504892,
+    "reject_share": 0.18056666666666665,
+    "cost_accept_all": 0.4424,
+    "cost_reject_all": 0.7788
+   },
+   "3": {
+    "threshold": 0.264312588759169,
+    "cost_per_customer": 0.3949,
+    "recall": 0.5910186859553949,
+    "precision": 0.5142257768454176,
+    "reject_share": 0.2542333333333333,
+    "cost_accept_all": 0.6636,
+    "cost_reject_all": 0.7788
+   },
+   "5": {
+    "threshold": 0.14909655153814197,
+    "cost_per_customer": 0.5412,
+    "recall": 0.8105786618444847,
+    "precision": 0.35088062622309196,
+    "reject_share": 0.511,
+    "cost_accept_all": 1.106,
+    "cost_reject_all": 0.7788
+   },
+   "10": {
+    "threshold": 0.09390328172836356,
+    "cost_per_customer": 0.6813333333333333,
+    "recall": 0.9284207353827607,
+    "precision": 0.2819550592650222,
+    "reject_share": 0.7283666666666667,
+    "cost_accept_all": 2.212,
+    "cost_reject_all": 0.7788
+   }
+  },
+  "hist_gb/pca": {
+   "2": {
+    "threshold": 0.33596326601037,
+    "cost_per_customer": 0.30816666666666664,
+    "recall": 0.4995479204339964,
+    "precision": 0.5601554579249747,
+    "reject_share": 0.19726666666666667,
+    "cost_accept_all": 0.4424,
+    "cost_reject_all": 0.7788
+   },
+   "3": {
+    "threshold": 0.23895357378883073,
+    "cost_per_customer": 0.4073,
+    "recall": 0.595539481615431,
+    "precision": 0.4867594531346225,
+    "reject_share": 0.27063333333333334,
+    "cost_accept_all": 0.6636,
+    "cost_reject_all": 0.7788
+   },
+   "5": {
+    "threshold": 0.15102765813719252,
+    "cost_per_customer": 0.5593333333333333,
+    "recall": 0.7730560578661845,
+    "precision": 0.3567454798331015,
+    "reject_share": 0.47933333333333333,
+    "cost_accept_all": 1.106,
+    "cost_reject_all": 0.7788
+   },
+   "10": {
+    "threshold": 0.09985560405601734,
+    "cost_per_customer": 0.7057333333333333,
+    "recall": 0.9358047016274864,
+    "precision": 0.26857538275235704,
+    "reject_share": 0.7707333333333334,
+    "cost_accept_all": 2.212,
+    "cost_reject_all": 0.7788
+   }
+  }
+ },
+ "calibration": {
+  "logistic/raw": {
+   "brier": 0.14061314999850352,
+   "ece": 0.006408238329311513,
+   "mean_pd": 0.22123279076177255,
+   "observed_rate": 0.2212,
+   "ece_after_pd_adjustment": 0.0991643553771568,
+   "mean_pd_after_adjustment": 0.12272706555969394
+  },
+  "logistic/pca": {
+   "brier": 0.14265379374853152,
+   "ece": 0.036172758209695566,
+   "mean_pd": 0.22122841939582996,
+   "observed_rate": 0.2212,
+   "ece_after_pd_adjustment": 0.10246648193617748,
+   "mean_pd_after_adjustment": 0.12047634855907834
+  },
+  "hist_gb/raw": {
+   "brier": 0.1329271576142384,
+   "ece": 0.007221442646726134,
+   "mean_pd": 0.22100898708700686,
+   "observed_rate": 0.2212,
+   "ece_after_pd_adjustment": 0.09579596172749459,
+   "mean_pd_after_adjustment": 0.1254040382725054
+  },
+  "hist_gb/pca": {
+   "brier": 0.13798650202435697,
+   "ece": 0.007299357264942478,
+   "mean_pd": 0.2207820049924168,
+   "observed_rate": 0.2212,
+   "ece_after_pd_adjustment": 0.09881356736976138,
+   "mean_pd_after_adjustment": 0.1223864326302386
+  }
+ },
+ "error_analysis": {
+  "model": "hist_gb/raw",
+  "threshold_cost5": 0.14909655153814197,
+  "groups": {
+   "PAY_1": [
+    {
+     "group": "-1",
+     "n": 8445,
+     "observed_default": 0.15618709295441088,
+     "mean_pd": 0.15186194159917943,
+     "auc": 0.6934691421413368,
+     "miss_rate_at_cost5": 0.33586050037907506,
+     "false_reject_rate_at_cost5": 0.3828234633735616
+    },
+    {
+     "group": "0",
+     "n": 14737,
+     "observed_default": 0.12811291307593134,
+     "mean_pd": 0.1332175281017823,
+     "auc": 0.689213432160519,
+     "miss_rate_at_cost5": 0.4152542372881356,
+     "false_reject_rate_at_cost5": 0.3163670324538875
+    },
+    {
+     "group": "1",
+     "n": 3688,
+     "observed_default": 0.33947939262472887,
+     "mean_pd": 0.33938797372526985,
+     "auc": 0.6748266812508853,
+     "miss_rate_at_cost5": 0.023961661341853034,
+     "false_reject_rate_at_cost5": 0.9051724137931034
+    },
+    {
+     "group": "2",
+     "n": 2667,
+     "observed_default": 0.6914135733033371,
+     "mean_pd": 0.6787102888706923,
+     "auc": 0.6044502810995169,
+     "miss_rate_at_cost5": 0.0,
+     "false_reject_rate_at_cost5": 1.0
+    },
+    {
+     "group": "3",
+     "n": 463,
+     "observed_default": 0.7192224622030238,
+     "mean_pd": 0.6971611590761088,
+     "auc": 0.6744051744051744,
+     "miss_rate_at_cost5": 0.0,
+     "false_reject_rate_at_cost5": 1.0
+    }
+   ],
+   "LIMIT_BAL (tứ phân vị)": [
+    {
+     "group": "(140000.0, 240000.0]",
+     "n": 7643,
+     "observed_default": 0.1734920842601073,
+     "mean_pd": 0.17688267982280784,
+     "auc": 0.7678243080332681,
+     "miss_rate_at_cost5": 0.2812971342383107,
+     "false_reject_rate_at_cost5": 0.33512743390850086
+    },
+    {
+     "group": "(240000.0, 1000000.0]",
+     "n": 7067,
+     "observed_default": 0.13980472619216075,
+     "mean_pd": 0.14485196283576982,
+     "auc": 0.7775448830612854,
+     "miss_rate_at_cost5": 0.3360323886639676,
+     "false_reject_rate_at_cost5": 0.24708011186050338
+    },
+    {
+     "group": "(50000.0, 140000.0]",
+     "n": 7614,
+     "observed_default": 0.24717625426845286,
+     "mean_pd": 0.2421998884097584,
+     "auc": 0.7869099349402613,
+     "miss_rate_at_cost5": 0.18862911795961743,
+     "false_reject_rate_at_cost5": 0.42725052337752967
+    },
+    {
+     "group": "(9999.999, 50000.0]",
+     "n": 7676,
+     "observed_default": 0.31787389265242316,
+     "mean_pd": 0.3140407137848098,
+     "auc": 0.7562982160077146,
+     "miss_rate_at_cost5": 0.08073770491803278,
+     "false_reject_rate_at_cost5": 0.7415966386554622
+    }
+   ],
+   "AGE": [
+    {
+     "group": "(0, 25]",
+     "n": 3871,
+     "observed_default": 0.26659777835184706,
+     "mean_pd": 0.2591960613328982,
+     "auc": 0.7775355581586485,
+     "miss_rate_at_cost5": 0.14631782945736435,
+     "false_reject_rate_at_cost5": 0.5329341317365269
+    },
+    {
+     "group": "(25, 35]",
+     "n": 12938,
+     "observed_default": 0.19825320760550316,
+     "mean_pd": 0.20394551695415897,
+     "auc": 0.7871256329926866,
+     "miss_rate_at_cost5": 0.2128654970760234,
+     "false_reject_rate_at_cost5": 0.38272438060348984
+    },
+    {
+     "group": "(35, 45]",
+     "n": 8522,
+     "observed_default": 0.21837596808260973,
+     "mean_pd": 0.2160275450714351,
+     "auc": 0.7896701314871,
+     "miss_rate_at_cost5": 0.20472864051585168,
+     "false_reject_rate_at_cost5": 0.4114997748085873
+    },
+    {
+     "group": "(45, 55]",
+     "n": 3825,
+     "observed_default": 0.24941176470588236,
+     "mean_pd": 0.24064571063283474,
+     "auc": 0.7833087617299285,
+     "miss_rate_at_cost5": 0.1540880503144654,
+     "false_reject_rate_at_cost5": 0.48693834900731453
+    },
+    {
+     "group": "(55, 100]",
+     "n": 844,
+     "observed_default": 0.26540284360189575,
+     "mean_pd": 0.2687416807681104,
+     "auc": 0.792770737327189,
+     "miss_rate_at_cost5": 0.14285714285714285,
+     "false_reject_rate_at_cost5": 0.5306451612903226
+    }
+   ]
+  }
+ },
+ "cost_ratio_note": "Tỷ lệ chi phí FN:FP là giả định nghiệp vụ, không đo từ dữ liệu."
+}

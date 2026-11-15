@@ -1,0 +1,87 @@
+{
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    99
+  ],
+  "feature_base": [
+    "LIMIT_BAL",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "UTIL_RATIO_1",
+    "UTIL_RATIO_2",
+    "UTIL_RATIO_3",
+    "UTIL_RATIO_4",
+    "UTIL_RATIO_5",
+    "UTIL_RATIO_6",
+    "AVG_UTIL_RATIO",
+    "PAY_RATIO_1",
+    "PAY_RATIO_2",
+    "PAY_RATIO_3",
+    "PAY_RATIO_4",
+    "PAY_RATIO_5",
+    "DELAY_MONTHS",
+    "MAX_DELAY",
+    "BILL_TREND",
+    "PAY_AMT_TREND"
+  ],
+  "extra_features": [
+    "PAY_RECENT_3_AVG",
+    "PAY_OLD_3_AVG",
+    "PAY_RECENCY_GAP",
+    "RECENT_DELAY_COUNT",
+    "RECENT_BILL_UTIL_AVG",
+    "RECENT_PAYMENT_TOTAL"
+  ],
+  "dataset": "Taiwan UCI default of credit card clients 2005",
+  "protocol": "Paired test split; fit/cal/test disjoint; isotonic fit only on calibration; same algorithm and hyperparameters; no test set used to tune",
+  "caution": "Unobserved income/employment/credit score not included; this is retrospective research, not validated deployment",
+  "paired_delta_recency_minus_baseline": {
+    "auc": [
+      -6.966538522146237e-05,
+      -0.00218405820542944,
+      0.0016611646601045749,
+      -0.0024565111413819007,
+      -0.0010324023059885556
+    ],
+    "pr_auc": [
+      0.000262138234030429,
+      -0.001313489233048748,
+      0.006554611460500626,
+      -0.0020995981060464297,
+      0.0015744414341555268
+    ],
+    "brier": [
+      0.0004004538059234619,
+      -0.00015297532081604004,
+      -6.16610050201416e-05,
+      0.0002840310335159302,
+      0.000379905104637146
+    ],
+    "ece": [
+      0.000731099244362354,
+      -0.002291212555641922,
+      0.0011708802849364711,
+      -0.0011509093448209256,
+      -0.005448901171912445
+    ]
+  }
+}

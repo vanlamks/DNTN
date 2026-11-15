@@ -1,0 +1,39 @@
+# ==== Core ML pipeline ====
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+scipy>=1.12
+statsmodels>=0.14      # VIF
+shap>=0.45
+joblib>=1.3
+openpyxl>=3.1
+pyarrow>=15.0           # parquet
+matplotlib>=3.8
+seaborn>=0.13
+
+# xgboost & lightgbm nằm ở requirements-boosting.txt riêng vì không phải môi
+# trường nào cũng cài được ngay (vd. Python 32-bit không có wheel sẵn cho 2
+# thư viện này). Cài file này xong, thử cài thêm requirements-boosting.txt;
+# nếu lỗi, pipeline vẫn chạy được với --algorithms logistic_regression random_forest.
+
+# ==== Backend (FastAPI) ====
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-multipart>=0.0.9
+
+# ==== Database (PostgreSQL) ====
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
+alembic>=1.13
+python-dotenv>=1.0
+
+# ==== Dev ====
+pytest>=8.0
+jupyter>=1.0
+
+# Auth / V3
+bcrypt>=4.1
+PyJWT>=2.8
+email-validator>=2.0
+httpx>=0.27

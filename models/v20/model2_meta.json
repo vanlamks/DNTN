@@ -1,0 +1,49 @@
+{
+ "features": [
+  "debt_ratio",
+  "housing_owned",
+  "housing_rent",
+  "housing_family",
+  "housing_other",
+  "owns_car",
+  "household_size",
+  "dependents_ratio",
+  "employment_years",
+  "credit_enquiries_12m",
+  "car_age_years"
+ ],
+ "n_train": 246008,
+ "n_test": 61503,
+ "default_rate": 0.08072881945686496,
+ "auc_holdout": 0.6128889527267476,
+ "seed_comparison": {
+  "seeds": [
+   42,
+   7,
+   123
+  ],
+  "auc_base8": [
+   0.5487,
+   0.5559,
+   0.5563
+  ],
+  "auc_v21": [
+   0.6129,
+   0.6168,
+   0.6127
+  ],
+  "auc_v22": [
+   0.6128,
+   0.6167,
+   0.6127
+  ],
+  "mean_base8": 0.5536,
+  "mean_v21": 0.6141,
+  "mean_v22": 0.6141
+ },
+ "mean_logit_train": -2.5010447868422307,
+ "logit_p05": -3.14251400383069,
+ "logit_p95": -1.8770405985013692,
+ "source": "Kaggle Home Credit Default Risk (application_train), random split 80/20",
+ "caveat": "Dữ liệu vay tiêu dùng, không phải thẻ tín dụng; chỉ dùng biến có ở cả hai phía; random split; PD2 chỉ dùng để so với mức trung bình."
+}

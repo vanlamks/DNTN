@@ -1,0 +1,147 @@
+{
+  "sample_test_n": 1000,
+  "seed": 42,
+  "shap_unit": "raw XGBoost log odds, NOT percentage contributions to probability",
+  "results": [
+    {
+      "feature": "PAY_1",
+      "mean_abs_shap_log_odds": 0.3289783000946045
+    },
+    {
+      "feature": "DELAY_MONTHS",
+      "mean_abs_shap_log_odds": 0.2671232521533966
+    },
+    {
+      "feature": "MAX_DELAY",
+      "mean_abs_shap_log_odds": 0.25309571623802185
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "mean_abs_shap_log_odds": 0.10605224967002869
+    },
+    {
+      "feature": "BILL_AMT1",
+      "mean_abs_shap_log_odds": 0.08723808079957962
+    },
+    {
+      "feature": "UTIL_RATIO_2",
+      "mean_abs_shap_log_odds": 0.07311632484197617
+    },
+    {
+      "feature": "PAY_AMT2",
+      "mean_abs_shap_log_odds": 0.07196605205535889
+    },
+    {
+      "feature": "PAY_AMT6",
+      "mean_abs_shap_log_odds": 0.07192447781562805
+    },
+    {
+      "feature": "BILL_TREND",
+      "mean_abs_shap_log_odds": 0.06874081492424011
+    },
+    {
+      "feature": "UTIL_RATIO_1",
+      "mean_abs_shap_log_odds": 0.05487808957695961
+    },
+    {
+      "feature": "PAY_AMT3",
+      "mean_abs_shap_log_odds": 0.0507550872862339
+    },
+    {
+      "feature": "PAY_RATIO_3",
+      "mean_abs_shap_log_odds": 0.04830370470881462
+    },
+    {
+      "feature": "PAY_RATIO_4",
+      "mean_abs_shap_log_odds": 0.045946430414915085
+    },
+    {
+      "feature": "BILL_AMT5",
+      "mean_abs_shap_log_odds": 0.04200591519474983
+    },
+    {
+      "feature": "PAY_AMT1",
+      "mean_abs_shap_log_odds": 0.041326068341732025
+    },
+    {
+      "feature": "PAY_AMT4",
+      "mean_abs_shap_log_odds": 0.03516016900539398
+    },
+    {
+      "feature": "PAY_RATIO_2",
+      "mean_abs_shap_log_odds": 0.0330318883061409
+    },
+    {
+      "feature": "PAY_AMT5",
+      "mean_abs_shap_log_odds": 0.03235659375786781
+    },
+    {
+      "feature": "UTIL_RATIO_3",
+      "mean_abs_shap_log_odds": 0.03214624151587486
+    },
+    {
+      "feature": "PAY_AMT_TREND",
+      "mean_abs_shap_log_odds": 0.030568944290280342
+    },
+    {
+      "feature": "PAY_RATIO_1",
+      "mean_abs_shap_log_odds": 0.02840585820376873
+    },
+    {
+      "feature": "AVG_UTIL_RATIO",
+      "mean_abs_shap_log_odds": 0.02826458215713501
+    },
+    {
+      "feature": "UTIL_RATIO_5",
+      "mean_abs_shap_log_odds": 0.022692475467920303
+    },
+    {
+      "feature": "BILL_AMT2",
+      "mean_abs_shap_log_odds": 0.02218208834528923
+    },
+    {
+      "feature": "BILL_AMT4",
+      "mean_abs_shap_log_odds": 0.02173863723874092
+    },
+    {
+      "feature": "PAY_RATIO_5",
+      "mean_abs_shap_log_odds": 0.020304162055253983
+    },
+    {
+      "feature": "BILL_AMT3",
+      "mean_abs_shap_log_odds": 0.018214451149106026
+    },
+    {
+      "feature": "PAY_3",
+      "mean_abs_shap_log_odds": 0.017584268003702164
+    },
+    {
+      "feature": "UTIL_RATIO_6",
+      "mean_abs_shap_log_odds": 0.01700996421277523
+    },
+    {
+      "feature": "PAY_2",
+      "mean_abs_shap_log_odds": 0.012540427967905998
+    },
+    {
+      "feature": "BILL_AMT6",
+      "mean_abs_shap_log_odds": 0.010981130413711071
+    },
+    {
+      "feature": "UTIL_RATIO_4",
+      "mean_abs_shap_log_odds": 0.01073441468179226
+    },
+    {
+      "feature": "PAY_6",
+      "mean_abs_shap_log_odds": 0.00843580812215805
+    },
+    {
+      "feature": "PAY_5",
+      "mean_abs_shap_log_odds": 0.007472071330994368
+    },
+    {
+      "feature": "PAY_4",
+      "mean_abs_shap_log_odds": 0.006443597376346588
+    }
+  ]
+}

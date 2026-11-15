@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "n_train": 24000,
+  "n_components": 17,
+  "seeds": [
+   42,
+   7,
+   123,
+   2024,
+   99
+  ],
+  "space": "PCA",
+  "note": "eta2 và tỷ lệ vỡ nợ dùng nhãn chỉ để đánh giá, không tham gia phân cụm."
+ },
+ "rows": [
+  {
+   "k": 2,
+   "inertia": 618023.9403737838,
+   "silhouette": 0.3081976285294252,
+   "davies_bouldin": 1.3558978842239944,
+   "calinski_harabasz": 7519.772556765945,
+   "stability_ari_mean": 0.9979017472493302,
+   "stability_ari_min": 0.9953385089700705,
+   "eta2_default": 0.022653119559898162,
+   "default_rate_range": 0.12518520852198642,
+   "min_cluster_share": 0.46879166666666666
+  },
+  {
+   "k": 3,
+   "inertia": 546289.2726970086,
+   "silhouette": 0.29372089217685743,
+   "davies_bouldin": 1.4214578660555854,
+   "calinski_harabasz": 5828.982542279378,
+   "stability_ari_mean": 0.9998878429660512,
+   "stability_ari_min": 0.9997623809964965,
+   "eta2_default": 0.03609058625218809,
+   "default_rate_range": 0.16532371712563163,
+   "min_cluster_share": 0.116125
+  },
+  {
+   "k": 4,
+   "inertia": 508323.69475220493,
+   "silhouette": 0.2649765055149059,
+   "davies_bouldin": 1.3871281809101206,
+   "calinski_harabasz": 4773.453924517378,
+   "stability_ari_mean": 0.9970180646755207,
+   "stability_ari_min": 0.9950341799005719,
+   "eta2_default": 0.11088369946290157,
+   "default_rate_range": 0.44830754958507524,
+   "min_cluster_share": 0.09645833333333333
+  },
+  {
+   "k": 5,
+   "inertia": 481260.9402553069,
+   "silhouette": 0.19342719571609754,
+   "davies_bouldin": 1.3901579246112292,
+   "calinski_harabasz": 4118.584230274378,
+   "stability_ari_mean": 0.6736847987402755,
+   "stability_ari_min": 0.44030993085807774,
+   "eta2_default": 0.0336007891088171,
+   "default_rate_range": 0.3390539371214306,
+   "min_cluster_share": 8.333333333333333e-05
+  },
+  {
+   "k": 6,
+   "inertia": 449241.5400338749,
+   "silhouette": 0.20212072218776997,
+   "davies_bouldin": 1.3091637257768682,
+   "calinski_harabasz": 3871.5938909719002,
+   "stability_ari_mean": 0.9962091452918245,
+   "stability_ari_min": 0.9917363567741441,
+   "eta2_default": 0.10547579137927643,
+   "default_rate_range": 0.6271404109589042,
+   "min_cluster_share": 4.1666666666666665e-05
+  },
+  {
+   "k": 7,
+   "inertia": 439484.1641971193,
+   "silhouette": 0.19191519437304902,
+   "davies_bouldin": 1.3755768938969937,
+   "calinski_harabasz": 3386.603695816857,
+   "stability_ari_mean": 0.9391043821754359,
+   "stability_ari_min": 0.8613839409637818,
+   "eta2_default": 0.1216327985741715,
+   "default_rate_range": 0.601269474899019,
+   "min_cluster_share": 4.1666666666666665e-05
+  },
+  {
+   "k": 8,
+   "inertia": 405497.7385001377,
+   "silhouette": 0.20441323653352853,
+   "davies_bouldin": 1.129938538003329,
+   "calinski_harabasz": 3433.2371404192468,
+   "stability_ari_mean": 0.9108679116021188,
+   "stability_ari_min": 0.8584197586094242,
+   "eta2_default": 0.10542464813691749,
+   "default_rate_range": 1.0,
+   "min_cluster_share": 8.333333333333333e-05
+  }
+ ]
+}

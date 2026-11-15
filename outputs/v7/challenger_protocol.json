@@ -1,0 +1,70 @@
+{
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    99
+  ],
+  "features": [
+    "LIMIT_BAL",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "UTIL_RATIO_1",
+    "UTIL_RATIO_2",
+    "UTIL_RATIO_3",
+    "UTIL_RATIO_4",
+    "UTIL_RATIO_5",
+    "UTIL_RATIO_6",
+    "AVG_UTIL_RATIO",
+    "PAY_RATIO_1",
+    "PAY_RATIO_2",
+    "PAY_RATIO_3",
+    "PAY_RATIO_4",
+    "PAY_RATIO_5",
+    "DELAY_MONTHS",
+    "MAX_DELAY",
+    "BILL_TREND",
+    "PAY_AMT_TREND"
+  ],
+  "candidates": {
+    "baseline": {
+      "n_estimators": 130,
+      "max_depth": 4,
+      "learning_rate": 0.07,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 1,
+      "reg_lambda": 1
+    },
+    "regularized_challenger": {
+      "n_estimators": 180,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "min_child_weight": 8,
+      "reg_lambda": 5
+    }
+  },
+  "dataset": "UCI Taiwan 2005",
+  "splits": "80/20 train/test, 20% train held out for isotonic calibration",
+  "selection_policy": "No automatic selection from test metrics; independent validation and fairness review required",
+  "note": "New context features absent from labelled data; fee rule not used as a target or feature."
+}
