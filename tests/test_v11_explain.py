@@ -155,7 +155,43 @@ def test_good_customer_has_fewer_levers(ref):
     assert out_good["pd_current"] < out_bad["pd_current"]
     assert len(out_good["improvements"]) <= len(out_bad["improvements"])
 
+def _build_surrogate_test_data(n=2000):
+    """Tạo dữ liệu tổng hợp có thể tái lập, không phụ thuộc dt.xlsx."""
+    rng = np.random.default_rng(42)
 
+    df = pd.DataFrame([BASE.copy() for _ in range(n)])
+
+    df["LIMIT_BAL"] = rng.integers(10000, 500001, size=n)
+    df["AGE"] = rng.integers(21, 70, size=n)
+    df["SEX"] = rng.integers(1, 3, size=n)
+    df["EDUCATION"] = rng.integers(1, 5, size=n)
+    df["MARRIAGE"] = rng.integers(1, 4, size=n)
+
+    risk = rng.integers(0, 4, size=n)
+
+    for i in range(1, 7):
+        df[f"PAY_{i}"] = np.clip(
+            risk + rng.integers(-2, 2, size=n),
+            -2,
+            5,
+        )
+
+        df[f"BILL_AMT{i}"] = (
+            df["LIMIT_BAL"]
+            * rng.uniform(0.05, 1.0, size=n)
+        ).astype(int)
+
+        df[f"PAY_AMT{i}"] = (
+            df[f"BILL_AMT{i}"]
+            * rng.uniform(0.0, 0.5, size=n)
+        ).astype(int)
+
+    probabilities = _toy_pd(df)
+    df["DEFAULT"] = (probabilities >= 0.5).astype(int)
+
+    assert df["DEFAULT"].nunique() == 2
+
+    return df
 # ---------------------------------------------------------------- điều phối (model thay thế)
 def test_build_explanation_with_surrogate(ref, monkeypatch):
     joblib = pytest.importorskip("joblib")
@@ -171,14 +207,13 @@ def test_build_explanation_with_surrogate(ref, monkeypatch):
     from backend.services import explain_service as svc
     from backend.services.model_loader import registry
     from src.data.cleaning import clean_categorical_codes
-    from src.data.load_data import load_raw_data
     from src.features.feature_engineering import add_derived_features
 
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         pre = joblib.load(ROOT / "models" / "v4" / "preprocessor.joblib")
         medians = joblib.load(ROOT / "models" / "v4" / "feature_medians.joblib")
-        df = clean_categorical_codes(load_raw_data()).dropna(subset=["DEFAULT"]).reset_index(drop=True)
+        df = clean_categorical_codes(_build_surrogate_test_data()).reset_index(drop=True)
         y = df["DEFAULT"].astype(int)
         fe = add_derived_features(df.drop(columns=["DEFAULT"]), medians=medians)[COLS]
         names = pre.get_feature_names_out()
