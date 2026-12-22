@@ -21,7 +21,10 @@ ACTIVE_ALGORITHM = "xgboost"
 # "model1_baseline" | "model2_segment" | "segmented"  — tuỳ theo kết luận Stage 3
 ACTIVE_MODEL_STRATEGY = "segmented"
 
+# CORS_ORIGINS trong .env / biến môi trường: các địa chỉ cách nhau bằng dấu phẩy.
+# Mặc định chỉ cho Vite dev server (chạy trên máy). Khi triển khai, đặt thành địa chỉ Vercel.
 CORS_ORIGINS = [
-    "http://localhost:5173",   # Vite dev server
-    "http://127.0.0.1:5173",
+    o.strip()
+    for o in os.getenv("CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",")
+    if o.strip()
 ]
